@@ -28,6 +28,10 @@ Menü → Verbindungen → **FilamentHub Server**: Adresse des Pi eintragen (zum
 - **Warnung**, wenn ein Druck viel länger dauert als gewohnt, und **Spulen-Check** beim Start.
 - **Sicherung** jede Nacht (Spulen, Verlauf, Druckliste), 30 Tage, in der App herunterladbar.
 
+## Neu in 1.3.127 (3D aus G-Code: Bögen, klare Fehler)
+
+Die 3D-Ansicht aus dem G-Code versteht jetzt auch Bögen (G2/G3, Bambu Studio nutzt sie bei „Bögen anpassen“). Klappt es nicht, steht der genaue Grund da (kein G-Code in der Datei oder keine Außenwände gefunden).
+
 ## Neu in 1.3.126 (Kleinere Sicherungen)
 
 - Das Dateiarchiv (`archive/`) kommt nicht mehr in die Home-Assistant-Sicherung (es wird auf dem Homeserver gesichert). Die Sicherung wird dadurch deutlich kleiner. Einstellungen und Spulen bleiben in der Sicherung.
