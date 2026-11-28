@@ -1,5 +1,5 @@
 name: FilamentHub Server
-version: "1.3.125"
+version: "1.3.126"
 slug: filamenthub_server
 description: Zeichnet jeden Druck deines Bambu-Druckers rund um die Uhr auf, auch ohne offene App.
 url: https://github.com/tomden234/filamenthub-addon
@@ -16,6 +16,9 @@ boot: auto
 init: false
 homeassistant_api: true
 # Zugriff auf den Home-Assistant-Ordner: ESP-YAML für ESPHome (esphome/) und Fotos für Push-Meldungen (www/filamenthub/)
+# Dateiarchiv wird auf dem Homeserver gesichert: nicht in die Home-Assistant-Sicherung (Paket 48)
+backup_exclude:
+  - "archive/**"
 map:
   - homeassistant_config:rw
 # Knopf „Web-UI öffnen“ in Home Assistant: die App direkt vom Pi

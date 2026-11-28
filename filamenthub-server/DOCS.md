@@ -28,6 +28,10 @@ Menü → Verbindungen → **FilamentHub Server**: Adresse des Pi eintragen (zum
 - **Warnung**, wenn ein Druck viel länger dauert als gewohnt, und **Spulen-Check** beim Start.
 - **Sicherung** jede Nacht (Spulen, Verlauf, Druckliste), 30 Tage, in der App herunterladbar.
 
+## Neu in 1.3.126 (Kleinere Sicherungen)
+
+- Das Dateiarchiv (`archive/`) kommt nicht mehr in die Home-Assistant-Sicherung (es wird auf dem Homeserver gesichert). Die Sicherung wird dadurch deutlich kleiner. Einstellungen und Spulen bleiben in der Sicherung.
+
 ## Neu in 1.3.125 (3D-Ansicht aus dem G-Code)
 
 Enthält die .3mf kein Modell (Bambu Studio lässt es beim Senden weg), baut der Server die 3D-Ansicht des laufenden Drucks aus dem G-Code der Platte (Außenwände, als Blocknetz).
