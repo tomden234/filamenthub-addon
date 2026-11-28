@@ -28,6 +28,14 @@ Menü → Verbindungen → **FilamentHub Server**: Adresse des Pi eintragen (zum
 - **Warnung**, wenn ein Druck viel länger dauert als gewohnt, und **Spulen-Check** beim Start.
 - **Sicherung** jede Nacht (Spulen, Verlauf, Druckliste), 30 Tage, in der App herunterladbar.
 
+## Neu in 1.3.129 (Spulenwechsel mitten im Druck)
+
+Wird eine Spule leer und der Drucker wechselt selbst auf eine zweite (gleiches Material und gleiche Farbe in beiden Slots), verteilt der Server die Gramm nach der Druckzeit je Slot auf beide Spulen. Eine Spule gibt höchstens, was die App noch von ihr kennt, der Rest geht an die andere. Beide Slots müssen in der App einer Spule zugewiesen sein.
+
+## Neu in 1.3.128 (Erste-Schicht-Meldung nur einmal)
+
+„Erste Schicht fertig?“ kam nach jedem Neustart des Add-ons nochmal, auch wenn du sie schon bestätigt hattest. Jetzt merkt sich der Server je Druck, dass sie schon kam (auch über Neustarts). Die 3D-Ansicht aus dem G-Code erkennt auch Bambu-Studio-Kennzeichnungen („; FEATURE: Outer wall“) und nennt bei Misserfolg die gefundenen Linientypen.
+
 ## Neu in 1.3.127 (3D aus G-Code: Bögen, klare Fehler)
 
 Die 3D-Ansicht aus dem G-Code versteht jetzt auch Bögen (G2/G3, Bambu Studio nutzt sie bei „Bögen anpassen“). Klappt es nicht, steht der genaue Grund da (kein G-Code in der Datei oder keine Außenwände gefunden).
