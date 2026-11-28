@@ -28,6 +28,10 @@ Menü → Verbindungen → **FilamentHub Server**: Adresse des Pi eintragen (zum
 - **Warnung**, wenn ein Druck viel länger dauert als gewohnt, und **Spulen-Check** beim Start.
 - **Sicherung** jede Nacht (Spulen, Verlauf, Druckliste), 30 Tage, in der App herunterladbar.
 
+## Neu in 1.3.125 (3D-Ansicht aus dem G-Code)
+
+Enthält die .3mf kein Modell (Bambu Studio lässt es beim Senden weg), baut der Server die 3D-Ansicht des laufenden Drucks aus dem G-Code der Platte (Außenwände, als Blocknetz).
+
 ## Neu in 1.3.124 (Status-LED übernimmt)
 
 War die alte Home-Assistant-Automation „filamenthub_status_led“ noch an, blieb der Streifen dunkel, weil sie ohne Bambu-Integration nichts tut. Der Server schaltet sie jetzt aus und steuert den Streifen selbst (Blau mit Balken = Druck, Gelb = Pause, Grün = fertig, Rot blinkend = Fehler).
